@@ -18,7 +18,7 @@
 
 💫 About Me
 
-👋 Hi, I'm Yadu Krishnan, an 18-year-old Computer Science freshman at Adi Sankara Institute of Engineering.
+👋 Hi, I'm Yadu Krishnan, an 20-year-old Computer Science freshman at Adi Sankara Institute of Engineering.
 
 I'm passionate about building real-world solutions using cutting-edge technology. I love working on web applications, mobile apps, offline-first systems, AI tools, and projects that create meaningful social impact.
 
@@ -139,18 +139,6 @@ Improved access to community literature.
 <img src="https://www.gitskins.com/api/section/stack?username=kunjaimonai&theme=github-dark&mode=dark" />
 </p>
 
-
-📈 GitHub Activity
-
-<p align="center">
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=kunjaimonai&theme=react-dark&hide_border=true" />
-</p>
-
-🐍 Contribution Snake
-
-<p align="center">
-<img src="https://raw.githubusercontent.com/kunjaimonai/kunjaimonai/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" />
-</p>
 
 🌐 Connect With Me
 

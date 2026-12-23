@@ -139,9 +139,6 @@ Improved access to community literature.
 <img src="https://www.gitskins.com/api/section/stack?username=kunjaimonai&theme=github-dark&mode=dark" />
 </p>
 
-<p align="center">
-<img src="https://www.gitskins.com/api/section/highlights?username=kunjaimonai&theme=github-dark&mode=dark&pv=mWDW3fYmK1LpCpEU" />
-</p>
 
 📈 GitHub Activity
 
